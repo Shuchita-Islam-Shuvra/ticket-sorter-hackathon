@@ -148,10 +148,7 @@ http://localhost:8000/docs
 
 The application can be deployed on:
 - Render
-- Railway
-- Fly.io
-- EC2
-- Vercel (with appropriate configuration)
+  
 
 **Render Start Command:**
 ```bash
