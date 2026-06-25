@@ -1,7 +1,5 @@
 # Ticket Sorter API
 
-**SUST CSE Carnival 2026 — Codex Community Hackathon**
-**QueueStorm Warmup: Mock Preliminary Task**
 
 ## Overview
 
